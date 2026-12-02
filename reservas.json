@@ -250,5 +250,14 @@
     "guests": 3,
     "hour": "A definir",
     "phone": "+351 920 223 044"
+  },
+  {
+    "name": "Laura Chilma",
+    "checkin": "2027-07-28",
+    "checkout": "2027-08-01",
+    "platform": "Airbnb",
+    "guests": 6,
+    "hour": "A definir",
+    "phone": "0652862767"
   }
 ]
