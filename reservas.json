@@ -241,5 +241,14 @@
     "guests": 6,
     "hour": "A definir",
     "phone": "00351920085333"
+  },
+  {
+    "name": "Serrano Herrera Jose Reinaldo",
+    "checkin": "2026-12-09",
+    "checkout": "2026-12-11",
+    "platform": "Booking.com",
+    "guests": 3,
+    "hour": "A definir",
+    "phone": "+351 920 223 044"
   }
 ]
