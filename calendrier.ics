@@ -472,8 +472,8 @@ DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261227
 SUMMARY:🏠 Casa do Mosteiro — séjour
-DESCRIPTION:Arrivée prévue : heure a confirmer. Détails : https://trick7
- 5014.github.io/casadomosteiro1/
+DESCRIPTION:Arrivée prévue : 14h00. Détails : https://trick75014.github.
+ io/casadomosteiro1/
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
