@@ -259,5 +259,23 @@
     "guests": 6,
     "hour": "A definir",
     "phone": "0652862767"
+  },
+  {
+    "name": "Olga Vidigal",
+    "checkin": "2027-04-23",
+    "checkout": "2027-04-26",
+    "platform": "Booking.com",
+    "guests": 4,
+    "hour": "A definir",
+    "phone": "916534798"
+  },
+  {
+    "name": "Felisbela Morais",
+    "checkin": "2027-04-30",
+    "checkout": "2027-05-03",
+    "platform": "Booking.com",
+    "guests": 4,
+    "hour": "A definir",
+    "phone": "917 347 035"
   }
 ]
