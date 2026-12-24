@@ -277,5 +277,14 @@
     "guests": 4,
     "hour": "A definir",
     "phone": "917 347 035"
+  },
+  {
+    "name": "Marcio Campos",
+    "checkin": "2026-12-28",
+    "checkout": "2027-01-05",
+    "platform": "Booking.com",
+    "guests": 5,
+    "hour": "A definir",
+    "phone": "+41 76 683 59 22"
   }
 ]
